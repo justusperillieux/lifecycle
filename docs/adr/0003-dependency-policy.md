@@ -23,7 +23,7 @@ becomes a transitive dependency of all of them.
 
 ## Considered options
 
-1. **Standard library plus `github.com/justusschock/concurrency`**
+1. **Standard library plus `github.com/justusperillieux/concurrency`**
    - Pro: one small, first-party dependency; the engine uses its
      `concurrency.Go` futures to run admitted actions.
    - Con: couples releases to concurrency's API.
@@ -39,7 +39,7 @@ becomes a transitive dependency of all of them.
 ## Decision
 
 We will depend only on the standard library and
-`github.com/justusschock/concurrency`. No third-party module is used.
+`github.com/justusperillieux/concurrency`. No third-party module is used.
 Adding a dependency requires a new ADR.
 
 ## Consequences
@@ -55,4 +55,4 @@ Adding a dependency requires a new ADR.
 
 ## Links
 
-- [concurrency](https://github.com/justusschock/concurrency)
+- [concurrency](https://github.com/justusperillieux/concurrency)

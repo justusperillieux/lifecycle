@@ -1,5 +1,5 @@
-module github.com/justusschock/lifecycle
+module github.com/justusperillieux/lifecycle
 
 go 1.25
 
-require github.com/justusschock/concurrency v0.1.0
+require github.com/justusperillieux/concurrency v0.2.0

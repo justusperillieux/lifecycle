@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	lifecycle "github.com/justusschock/lifecycle"
+	lifecycle "github.com/justusperillieux/lifecycle"
 )
 
 // FR-LIFE-19

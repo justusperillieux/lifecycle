@@ -51,16 +51,16 @@ We choose option 1.
 
 Public:
 
-- `github.com/justusschock/lifecycle`: `Action`, `Phase`, `Plan`,
+- `github.com/justusperillieux/lifecycle`: `Action`, `Phase`, `Plan`,
   `NewPlan`, `PhaseSpec`, `Topology`, `NewTopology`, `Engine`, `NewEngine`,
   `Coordinator`, `OpenCoordinator`, `Execution`, `Options` (including
   `Options.Clock`, which defaults to `time.Now` when nil), `Store`,
   `Session`, `Snapshot`, `PhaseState`, `PhaseStatus` and `RunStatus` with
   their constants (including the deprecated `PhaseFailed` alias of
   `PhaseEnterFailed`), and all `Err*` sentinels.
-- `github.com/justusschock/lifecycle/memory`: `Store`, `NewStore`, and
+- `github.com/justusperillieux/lifecycle/memory`: `Store`, `NewStore`, and
   the `Store.Load`/`Store.Save` conveniences for inspecting and seeding runs.
-- `github.com/justusschock/lifecycle/handoff`: `Artifact`,
+- `github.com/justusperillieux/lifecycle/handoff`: `Artifact`,
   `NewArtifact`, `Receipt`, `Exporter`, `Transport`, `Adopter`, `Protocol`,
   `NewProtocol`.
 

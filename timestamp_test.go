@@ -7,8 +7,8 @@ import (
 	"testing/synctest"
 	"time"
 
-	lifecycle "github.com/justusschock/lifecycle"
-	"github.com/justusschock/lifecycle/memory"
+	lifecycle "github.com/justusperillieux/lifecycle"
+	"github.com/justusperillieux/lifecycle/memory"
 )
 
 // FR-LIFE-16

@@ -5,8 +5,8 @@ import (
 	"errors"
 	"testing"
 
-	lifecycle "github.com/justusschock/lifecycle"
-	"github.com/justusschock/lifecycle/memory"
+	lifecycle "github.com/justusperillieux/lifecycle"
+	"github.com/justusperillieux/lifecycle/memory"
 )
 
 // FR-LIFE-13, FR-LIFE-17
