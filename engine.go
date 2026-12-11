@@ -7,9 +7,9 @@ import (
 	"slices"
 	"time"
 
-	concurrency "github.com/justusschock/concurrency"
+	concurrency "github.com/justusperillieux/concurrency"
 
-	"github.com/justusschock/lifecycle/internal/nilcheck"
+	"github.com/justusperillieux/lifecycle/internal/nilcheck"
 )
 
 // Engine automatically drives a callback-bearing Plan through a durable

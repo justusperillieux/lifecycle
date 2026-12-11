@@ -106,7 +106,7 @@ artifacts.
 |---|---|---|
 | NFR-LIFE-01 | All exported types document their concurrency safety; shared types are safe for concurrent use. | `go test -race -count=3 ./...` passes. |
 | NFR-LIFE-02 | Tests are deterministic: time and goroutine coordination use `testing/synctest`, with no real sleeps or wall-clock deadlines. | No `time.Sleep`/`time.After` waits outside synctest bubbles; repeated runs pass. |
-| NFR-LIFE-03 | Minimal dependencies: the standard library plus `github.com/justusschock/concurrency`. | `go list -m all` lists only these modules. |
+| NFR-LIFE-03 | Minimal dependencies: the standard library plus `github.com/justusperillieux/concurrency`. | `go list -m all` lists only these modules. |
 | NFR-LIFE-04 | Supported toolchains: Go 1.25 and the two latest upstream releases. | CI matrix `1.25.x`, `oldstable`, `stable`. |
 | NFR-LIFE-05 | The library never logs, writes to stdout/stderr or keeps global mutable state. | Code review; no `log`/`fmt.Print` in non-test code. |
 | NFR-LIFE-06 | Caller-owned data is never shared: maps and slices are copied at every API and store boundary. | `TestPlanOwnsItsGraphData`, `TestStoreReturnsNotFoundAndCopiesSnapshots`, `TestNewArtifactCopiesInputsAndComputesStableIdentity`. |

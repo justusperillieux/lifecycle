@@ -6,8 +6,8 @@ import (
 	"testing"
 	"testing/synctest"
 
-	lifecycle "github.com/justusschock/lifecycle"
-	"github.com/justusschock/lifecycle/memory"
+	lifecycle "github.com/justusperillieux/lifecycle"
+	"github.com/justusperillieux/lifecycle/memory"
 )
 
 type coordinatorResult struct {

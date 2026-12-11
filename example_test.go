@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	lifecycle "github.com/justusschock/lifecycle"
-	"github.com/justusschock/lifecycle/memory"
+	lifecycle "github.com/justusperillieux/lifecycle"
+	"github.com/justusperillieux/lifecycle/memory"
 )
 
 // Example starts three dependent phases in order and stops them in reverse.

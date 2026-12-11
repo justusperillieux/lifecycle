@@ -16,4 +16,4 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/justusschock/lifecycle
+        - github.com/justusperillieux/lifecycle
